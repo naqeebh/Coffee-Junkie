@@ -1,0 +1,24 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.banner {
+    border: 10px solid rebeccapurple;
+    padding: 3rem;
+    margin: 3rem;
+}
+
+.banner p {
+    font-size: 3rem;
+}
+
+img {
+    float: right;
+}
+
+p {
+    clear: left;
+}

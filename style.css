@@ -1,0 +1,29 @@
+h1 {
+    color: green;
+    background-color: black;
+}
+
+p {
+    color: blue;
+     background-color: blueviolet;
+}
+
+h2 {
+    color: pink;
+    background-color: rgb(11, 172, 172);
+}
+
+#title {
+    color: brown;
+}
+
+.title {
+    color: blue;
+    font-family: monospace;
+    line-height: 1.5;
+    font-size: 20px;
+    border: 3px solid black;
+    margin:0px;
+    padding: 20px;
+    display: flex;
+}
