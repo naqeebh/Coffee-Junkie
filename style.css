@@ -1,29 +1,40 @@
 h1 {
-    color: green;
-    background-color: black;
+  color: green;
+  background-color: black;
 }
 
 p {
-    color: blue;
-     background-color: blueviolet;
+  color: blue;
+  background-color: blueviolet;
 }
 
 h2 {
-    color: pink;
-    background-color: rgb(11, 172, 172);
+  color: pink;
+  background-color: rgb(11, 172, 172);
 }
 
 #title {
-    color: brown;
+  color: brown;
 }
 
 .title {
-    color: blue;
-    font-family: monospace;
-    line-height: 1.5;
-    font-size: 20px;
-    border: 3px solid black;
-    margin:0px;
-    padding: 20px;
-    display: flex;
+  color: blue;
+  font-family: monospace;
+  line-height: 1.5;
+  font-size: 20px;
+  border: 3px solid black;
+  margin: 0px;
+  padding: 20px;
+  display: flex;
+}
+
+.copyright {
+  text-align: center;
+}
+
+#feedback-form {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  max-width: 30%;
 }
